@@ -1,10 +1,10 @@
-Wireless Signal Simulator using Python
+#Wireless Signal Simulator using Python
 
-About the Project
+#About the Project
 
 This is a beginner-friendly ECE mini-project that simulates wireless signals using Python in Google Colab.
 
-Experiments
+#Experiments
 
 - Sine wave signal generation
 - Frequency and amplitude variation
@@ -14,17 +14,17 @@ Experiments
 - Noise reduction using Moving Average Filter
 - Comparison of original, noisy and filtered signals
 
-Tools Used
+#Tools Used
 
 - Python
 - Google Colab
 - NumPy
 - Matplotlib
 
-Learning Outcomes
+#Learning Outcomes
 
 Learned basic concepts of signal generation, noise, SNR and digital signal processing.
 
-Project Type
+#Project Type
 
 Electronics and Communication Engineering (ECE) – Mini Project
